@@ -461,3 +461,30 @@ Humans always wanted to do complex calculations easily. Early machines were buil
 [⬆ Back to Table of Contents](#toc)
 
 ---
+
+<a id="sec-5-4"></a>
+### 5.4 Is Moore's Law Still Valid Today?
+
+**Easy Definition:** Moore's Law held for decades, but its **pace has slowed** because of physical limits.
+
+**Challenges:**
+- **Heat dissipation**
+- **Quantum effects**
+- **High production cost**
+
+**New directions that keep pushing performance:**
+- **3D transistors**
+- **Multi-core architectures**
+- **Quantum computing**
+- **Neuromorphic chips**
+
+**Key Points:**
+- It is **slowing, not completely dead**
+- Industry now improves performance through **alternative ways**, not only by shrinking transistors
+- Its **legacy** still inspires semiconductor innovation
+
+**Exam Tip:** Good answer format: *"Moore's Law has slowed due to heat, quantum effects and cost, but 3D transistors and multi-core designs keep performance improving."*
+
+[⬆ Back to Table of Contents](#toc)
+
+---
