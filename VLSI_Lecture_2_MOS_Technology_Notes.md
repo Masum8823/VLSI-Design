@@ -177,3 +177,40 @@
 [⬆ Back to Table of Contents](#toc)
 
 ---
+
+
+<a id="sec-6"></a>
+## 6. Construction of MOS
+
+**Easy Definition:** A MOS transistor is built on a **bulk (substrate)** with **two doped regions (Source and Drain)**, and a **metal gate** separated from the silicon by a thin **gate oxide**.
+
+**Explanation:** The structure has these parts:
+- **Bulk / Substrate** (base silicon)
+- **Source** and **Drain** regions (heavily doped, opposite type to the bulk)
+- **Gate Oxide** (thin insulating layer)
+- **Metal Gate** (on top of the oxide)
+- **Metal contacts** (for Source and Drain connections)
+
+**Difference Table: PMOS vs NMOS Construction**
+
+| Part | **PMOS** | **NMOS** |
+|---|---|---|
+| **Bulk (substrate)** | **n-type** | **p-type** |
+| **Source & Drain regions** | **p-type** | **n-type** |
+| **Gate** | Metal gate over gate oxide | Metal gate over gate oxide |
+| **Charge carriers** | Holes | Electrons |
+
+**Key Points:**
+- Source and Drain are made of the **opposite type** of the bulk
+- **Gate oxide** electrically **insulates** the gate from the bulk
+- **Metal contacts** connect Source, Gate and Drain to outside
+- NMOS: **p-type bulk + n-type S/D**
+- PMOS: **n-type bulk + p-type S/D**
+
+**Example:** Think of a **sandwich**: Metal (top) → Oxide (middle) → Semiconductor (bottom). That is exactly **M-O-S**.
+
+**Exam Tip:** In diagram questions, always label: **Source, Gate, Drain, Metal Contact, Metal Gate, Gate Oxide, Bulk**, and write the **n-type / p-type** regions clearly. Do not swap NMOS and PMOS bulk types.
+
+[⬆ Back to Table of Contents](#toc)
+
+---
