@@ -488,3 +488,26 @@ Humans always wanted to do complex calculations easily. Early machines were buil
 [⬆ Back to Table of Contents](#toc)
 
 ---
+
+<a id="revision"></a>
+## 6. Revision Sheet
+
+### Quick Timeline
+
+| Year | Event |
+|---|---|
+| c. 3000 BC | Abacus |
+| 1642 | Pascaline (Blaise Pascal) |
+| 1822 | Difference Engine (Babbage) |
+| 1837 | Analytical Engine (Babbage) |
+| 1946 | ENIAC |
+| 1947 | Transistor invented (Bell Labs) |
+| 1951 | UNIVAC I |
+| Late 1950s | IC invented (Kilby & Noyce) |
+| 1959 | IBM 1401 |
+| 1960 | CDC 1604 |
+| 1964 | IBM System/360 |
+| 1965 | PDP-8; Moore's Law stated |
+| 1971 | Intel 4004 (4-bit) |
+| 1976 | Intel 8085 (8-bit) |
+| 1993 | Intel Pentium |
