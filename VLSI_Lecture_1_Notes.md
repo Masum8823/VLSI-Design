@@ -291,3 +291,22 @@ Humans always wanted to do complex calculations easily. Early machines were buil
 [⬆ Back to Table of Contents](#toc)
 
 ---
+
+<a id="sec-3-4"></a>
+### 3.4 Very Large Scale Integration (VLSI)
+
+**Easy Definition:** ICs with **10,000 or more gates** on a single chip.
+
+**Key Points:**
+- Introduced in the **late 1970s**
+- Used for **advanced microprocessors, memory chips, application-specific processors**
+- Played a big role in **personal computers** and **portable electronics**
+- **Modern CPUs and GPUs** are VLSI examples
+
+**Example:** The processor in your laptop or phone.
+
+**Exam Tip:** **VLSI = 10,000+ gates.** This is the *main topic of the course*, so write the definition word by word.
+
+[⬆ Back to Table of Contents](#toc)
+
+---
