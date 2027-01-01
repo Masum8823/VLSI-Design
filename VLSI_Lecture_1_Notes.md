@@ -414,3 +414,30 @@ Humans always wanted to do complex calculations easily. Early machines were buil
 [⬆ Back to Table of Contents](#toc)
 
 ---
+
+<a id="sec-5-2"></a>
+### 5.2 How It Predicted the Transistor Count Increase
+
+**Explanation:** Moore's Law correctly predicted **exponential growth** in transistor density. More transistors → more powerful and efficient CPUs → computers became smaller, faster and cheaper.
+
+**Transistor count over the decades (from lecture figure):**
+
+| Decade | Chip Type | Transistor Count |
+|---|---|---|
+| **1950s** | Silicon transistor | 1 |
+| **1960s** | TTL Quad Gate | 16 |
+| **1970s** | 8-bit microprocessor | 4,500 |
+| **1980s** | 32-bit microprocessor | 275,000 |
+| **1990s** | 32-bit microprocessor | 3,100,000 |
+| **2000s** | 64-bit microprocessor | 592,000,000 |
+
+**Key Points:**
+- **Intel 4004 (1971):** about **2,300 transistors**
+- **Modern Intel Core i9:** **billions** of transistors
+- The growth is **exponential**, not linear
+
+**Exam Tip:** Do not mix the numbers. Say "Intel 4004 ≈ 2,300 transistors (1971)" and "modern CPUs = billions".
+
+[⬆ Back to Table of Contents](#toc)
+
+---
