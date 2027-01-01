@@ -115,3 +115,29 @@ Humans always wanted to do complex calculations easily. Early machines were buil
 [⬆ Back to Table of Contents](#toc)
 
 ---
+
+<a id="sec-1-3"></a>
+### 1.3 Second Generation Computers (1950s – 1960s)
+
+**Technology Used:** **Transistors**
+
+**Easy Definition:** Second generation computers used transistors (semiconductor switches) instead of vacuum tubes.
+
+**Explanation:** The **transistor was invented in 1947** by **John Bardeen, William Shockley and Walter Brattain** at **Bell Labs**. It replaced vacuum tubes and improved size, speed and reliability.
+
+**Key Points:**
+- Transistor = **semiconductor switch**
+- Uses **much less power**, produces **less heat**
+- Computers became **smaller, faster, cheaper**
+- **Examples:**
+  - **IBM 1401 (1959):** one of the first widely used transistor computers (business data processing)
+  - **CDC 1604 (1960):** among the first to use **only transistors** (fast scientific calculation)
+- Computers expanded into **commercial + scientific** fields
+
+**Example:** Replacing a big hot bulb with a tiny LED. Same job (ON/OFF switching), much smaller and cooler.
+
+**Exam Tip:** Remember the 3 inventors (**Bardeen, Shockley, Brattain**), place (**Bell Labs**) and year (**1947**). This is a very common short question.
+
+[⬆ Back to Table of Contents](#toc)
+
+---
