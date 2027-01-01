@@ -141,3 +141,29 @@ Humans always wanted to do complex calculations easily. Early machines were buil
 [⬆ Back to Table of Contents](#toc)
 
 ---
+
+<a id="sec-1-4"></a>
+### 1.4 Third Generation Computers (1960s – 1970s)
+
+**Technology Used:** **Integrated Circuits (ICs)**
+
+**Easy Definition:** An **IC** puts many transistors and other components on a **single silicon chip**.
+
+**Explanation:** ICs dramatically reduced size, cost and power use, while increasing speed and reliability. **Jack Kilby** and **Robert Noyce** independently developed the first ICs in the **late 1950s**.
+
+**Key Points:**
+- IC = multiple transistors + components on **one silicon chip**
+- Benefits: smaller size, lower cost, lower power, higher speed, better reliability
+- **Inventors:** Jack Kilby and Robert Noyce (independently)
+- **Examples:**
+  - **IBM System/360 (1964):** a *family* of compatible machines for both business and scientific tasks
+  - **PDP-8 by DEC (1965):** one of the first commercially successful **minicomputers**
+- ICs opened the way to the **microprocessor revolution** and later **VLSI**
+
+**Example:** Instead of connecting 1000 separate parts by wires on a big board, you get them all inside one tiny chip.
+
+**Exam Tip:** **IC → Microprocessor → VLSI** is the logical chain. Kilby and Noyce worked **independently**, so write "independently" in the answer.
+
+[⬆ Back to Table of Contents](#toc)
+
+---
