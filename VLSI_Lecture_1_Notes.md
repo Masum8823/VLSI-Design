@@ -343,3 +343,24 @@ Humans always wanted to do complex calculations easily. Early machines were buil
 [⬆ Back to Table of Contents](#toc)
 
 ---
+
+<a id="sec-3-7"></a>
+### 3.7 Comparison Table: SSI to SoC
+
+| Level | Full Form | Size (as per lecture) | Era | Typical Uses |
+|---|---|---|---|---|
+| **SSI** | Small Scale Integration | 10 – 100 gates | 1960s | Basic gates, counters, flip-flops, multiplexers |
+| **MSI** | Medium Scale Integration | 100 – 1000 gates | Late 1960s | ALU, encoders, small memory blocks |
+| **LSI** | Large Scale Integration | 1000 – 10,000 gates | 1970s – 1980s | Microprocessors, memory, DSP |
+| **VLSI** | Very Large Scale Integration | 10,000+ gates | Late 1970s | Advanced CPUs, GPUs, memory chips |
+| **ULSI** | Ultra Large Scale Integration | Millions of transistors | Late 1980s – 1990s | High-performance processors, ASICs |
+| **SoC** | System on Chip | Entire system on one chip | Modern | Smartphones, tablets, embedded systems |
+
+**Exam Tip:**
+- Lecture text counts **gates** (10-100, 100-1000, 1000-10,000, 10,000+). The lecture's figure shows **transistors per chip** (SSI 10-100, MSI 100s-1000, LSI 1000-100,000, VLSI up to 1 million, ULSI millions-billions). Different books use different ranges, so **write the range your teacher/lecture gave** and mention "gates" or "transistors" clearly.
+- Common confusion: **VLSI vs ULSI** → VLSI = 10,000+ gates, ULSI = **millions** of transistors.
+- Common confusion: **ULSI vs SoC** → ULSI is about *number of transistors*, SoC is about *whole system on one chip*.
+
+[⬆ Back to Table of Contents](#toc)
+
+---
