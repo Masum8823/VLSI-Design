@@ -167,3 +167,19 @@ Humans always wanted to do complex calculations easily. Early machines were buil
 [⬆ Back to Table of Contents](#toc)
 
 ---
+
+<a id="sec-1-5"></a>
+### 1.5 Generations at a Glance
+
+| Generation | Period | Technology | Main Features | Examples |
+|---|---|---|---|---|
+| **Mechanical** | Before 1940s | Gears, beads, wheels | Basic arithmetic automation | Abacus, Pascaline, Difference Engine |
+| **1st** | 1940s – 1950s | **Vacuum Tubes** | Huge, hot, high power, unreliable | ENIAC, UNIVAC I |
+| **2nd** | 1950s – 1960s | **Transistors** | Smaller, faster, less power | IBM 1401, CDC 1604 |
+| **3rd** | 1960s – 1970s | **ICs** | Compact, cheap, reliable | IBM System/360, PDP-8 |
+
+**Exam Tip:** Memorize this table in the order **Tube → Transistor → IC**. A comparison table question is very likely.
+
+[⬆ Back to Table of Contents](#toc)
+
+---
