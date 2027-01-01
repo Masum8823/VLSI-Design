@@ -259,3 +259,19 @@ Humans always wanted to do complex calculations easily. Early machines were buil
 [⬆ Back to Table of Contents](#toc)
 
 ---
+
+<a id="sec-3-2"></a>
+### 3.2 Medium Scale Integration (MSI)
+
+**Easy Definition:** ICs with **100 to 1000 gates** per chip.
+
+**Key Points:**
+- Introduced in the **late 1960s**
+- More complex functions: **ALU, encoders, small memory blocks**
+- Helped build more sophisticated digital systems and **minicomputers**
+
+**Example:** A chip that can do a small calculation (like an adder/ALU block).
+
+[⬆ Back to Table of Contents](#toc)
+
+---
