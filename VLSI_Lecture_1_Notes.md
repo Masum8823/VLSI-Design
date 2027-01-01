@@ -231,3 +231,15 @@ Humans always wanted to do complex calculations easily. Early machines were buil
 [⬆ Back to Table of Contents](#toc)
 
 ---
+
+
+<a id="sec-3"></a>
+## 3. Classification of ICs by Integration Scale
+
+**Easy Definition:** ICs are grouped by **how many gates (or transistors)** they contain on one chip. This is called the **level (scale) of integration**.
+
+**Explanation:** More gates per chip = higher integration = more advanced technology.
+
+**Order to remember:** **SSI → MSI → LSI → VLSI → ULSI → SoC**
+
+---
