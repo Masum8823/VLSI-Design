@@ -243,3 +243,19 @@ Humans always wanted to do complex calculations easily. Early machines were buil
 **Order to remember:** **SSI → MSI → LSI → VLSI → ULSI → SoC**
 
 ---
+
+<a id="sec-3-1"></a>
+### 3.1 Small Scale Integration (SSI)
+
+**Easy Definition:** ICs with **10 to 100 gates** per chip.
+
+**Key Points:**
+- Developed in the **1960s**
+- Basic logic functions: **AND, OR, NOT**
+- Used in: **counters, flip-flops, multiplexers**
+
+**Example:** A basic chip that has just a few logic gates, like a simple switch-board.
+
+[⬆ Back to Table of Contents](#toc)
+
+---
