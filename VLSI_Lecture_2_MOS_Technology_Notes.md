@@ -49,3 +49,31 @@
 [⬆ Back to Table of Contents](#toc)
 
 ---
+
+<a id="sec-2"></a>
+## 2. MOS Technology and MOSFET
+
+**Easy Definition:** **MOS = Metal-Oxide-Semiconductor.** It is the technology used to build **MOSFETs** (Metal-Oxide-Semiconductor Field Effect Transistors).
+
+**Explanation:** A MOSFET has **3 terminals**. The **Gate** controls how much current flows between **Source** and **Drain**. The control is done by an **electric field**, and no direct contact is needed between the gate and the channel.
+
+**Key Points:**
+- **MOS** = **M**etal + **O**xide + **S**emiconductor (the 3 layers)
+- Used to build **MOSFETs**
+- **3 terminals:**
+
+| Terminal | Short | Role |
+|---|---|---|
+| **Gate** | G | Control terminal; decides ON/OFF |
+| **Source** | S | Current enters / carriers start from here |
+| **Drain** | D | Current leaves / carriers collect here |
+
+- **Gate controls the Source-Drain current** through an **electric field**
+
+**Example:** Think of a **water tap**. The tap handle = Gate, water coming in = Source, water going out = Drain. A small turn of the handle controls the big water flow.
+
+**Exam Tip:** Do not write "gate injects current". Correct line: **"Gate controls current using an electric field."**
+
+[⬆ Back to Table of Contents](#toc)
+
+---
