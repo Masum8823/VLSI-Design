@@ -77,3 +77,32 @@
 [⬆ Back to Table of Contents](#toc)
 
 ---
+
+<a id="sec-3"></a>
+## 3. Types of MOSFETs: NMOS, PMOS, CMOS
+
+**Easy Definition:** MOSFETs are mainly of 3 types based on which charge carriers are used: **NMOS, PMOS and CMOS**.
+
+**Key Points:**
+- **NMOS:** uses **electrons**, **faster** switching
+- **PMOS:** uses **holes**, **slower**
+- **CMOS:** **combines NMOS and PMOS** for efficiency
+
+**Difference Table:**
+
+| Feature | NMOS | PMOS | CMOS |
+|---|---|---|---|
+| **Charge carrier** | Electrons | Holes | Both (NMOS + PMOS together) |
+| **Speed** | Faster switching | Slower | Efficient combination |
+| **Channel name** | N-Channel | P-Channel | N + P channels together |
+| **Main idea** | Single type | Single type | Uses both types in one circuit |
+
+**Example:** NMOS is like a fast runner, PMOS is like a slower runner. CMOS is a team where both work together so the overall result is efficient.
+
+**Exam Tip:**
+- **NMOS = electrons = faster**, **PMOS = holes = slower**. Examiners love this.
+- Very common confusion: **N-type/P-type** (semiconductor material) vs **NMOS/PMOS** (transistor type). They are related but not the same thing.
+
+[⬆ Back to Table of Contents](#toc)
+
+---
