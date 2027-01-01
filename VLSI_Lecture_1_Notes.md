@@ -55,3 +55,33 @@ Humans always wanted to do complex calculations easily. Early machines were buil
 [⬆ Back to Table of Contents](#toc)
 
 ---
+<a id="sec-1-1"></a>
+### 1.1 Mechanical Calculators
+
+**Easy Definition:** Mechanical calculators are the earliest computing devices that used physical parts (beads, gears, wheels) to do arithmetic.
+
+**Explanation:** These devices were the foundation of modern computers because they automated basic arithmetic.
+
+| Device | Year | Inventor | What it did |
+|---|---|---|---|
+| **Abacus** | c. 3000 BC | Ancient origin | Beads on rods represent numbers; first known calculation tool |
+| **Pascaline** | 1642 | Blaise Pascal | Addition & subtraction using gears and wheels |
+| **Difference Engine** | 1822 | Charles Babbage | Calculate and print polynomial tables automatically (**never completed**) |
+| **Analytical Engine** | 1837 | Charles Babbage | Had memory, input/output, conditional branching (**concept only**) |
+
+**Key Points:**
+- **Abacus** = first known arithmetic tool (merchants and mathematicians used it for centuries)
+- **Pascaline** = first big step toward automated computation
+- **Difference Engine** = first *mechanical computer* design, but not finished (technical + funding problems)
+- **Analytical Engine** = first conceptual design of a **general-purpose programmable computer**
+
+**Example:** Abacus is like a manual calculator you still see in some shops. Pascaline is like an old odometer-style gear counter.
+
+**Exam Tip:**
+- Difference Engine → only **polynomial tables** (special purpose)
+- Analytical Engine → **general purpose + programmable** (memory, I/O, branching)
+- Do not mix up their years: **1822 vs 1837**
+
+[⬆ Back to Table of Contents](#toc)
+
+---
