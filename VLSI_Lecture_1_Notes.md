@@ -511,3 +511,15 @@ Humans always wanted to do complex calculations easily. Early machines were buil
 | 1971 | Intel 4004 (4-bit) |
 | 1976 | Intel 8085 (8-bit) |
 | 1993 | Intel Pentium |
+
+### Must-Remember Keywords
+
+- **Vacuum tube** → 1st gen | **Transistor** → 2nd gen | **IC** → 3rd gen
+- **ENIAC** = first general-purpose programmable electronic computer
+- **UNIVAC I** = first commercial computer
+- **Transistor inventors:** Bardeen, Shockley, Brattain (Bell Labs, 1947)
+- **IC inventors:** Kilby and Noyce (independently, late 1950s)
+- **Intel 4004:** 1971, 4-bit, ~2,300 transistors
+- **SSI → MSI → LSI → VLSI → ULSI → SoC**
+- **VLSI** = 10,000+ gates
+- **Moore's Law:** doubling every ~2 years (Gordon Moore, 1965)
