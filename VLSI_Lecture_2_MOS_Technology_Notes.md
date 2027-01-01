@@ -214,3 +214,30 @@
 [⬆ Back to Table of Contents](#toc)
 
 ---
+
+<a id="sec-7"></a>
+## 7. Sealing of MOS Circuits
+
+<a id="sec-7-1"></a>
+### 7.1 What is Sealing and Why It Matters
+
+**Easy Definition:** In microelectronics, **sealing** means **protecting the delicate silicon chip**. It is not only "closing" something like a bottle.
+
+**Sealing protects the chip from:**
+- **Moisture**
+- **Dust**
+- **Physical damage**
+- **Contamination** (can change electrical properties)
+
+**Why Sealing Matters:**
+- **Prevent leakage currents**
+- **Avoid corrosion** of metal interconnects
+- **Ensure reliability** over time
+
+**Example:** Like putting your phone in a protective case, but for a chip. The chip is only **micrometers wide**, so even **a speck of dust can destroy it**.
+
+**Exam Tip:** Write the 4 enemies of the chip: **Moisture, Dust, Damage, Contamination**, and the 3 benefits: **no leakage, no corrosion, long reliability.**
+
+[⬆ Back to Table of Contents](#toc)
+
+---
