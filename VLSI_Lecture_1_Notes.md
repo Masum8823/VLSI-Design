@@ -523,3 +523,22 @@ Humans always wanted to do complex calculations easily. Early machines were buil
 - **SSI → MSI → LSI → VLSI → ULSI → SoC**
 - **VLSI** = 10,000+ gates
 - **Moore's Law:** doubling every ~2 years (Gordon Moore, 1965)
+
+### One-Line Summary
+
+> Mechanical → Vacuum Tube → Transistor → IC → Microprocessor → VLSI → ULSI → SoC. Moore's Law explains *why* chips kept getting smaller, faster and cheaper.
+
+### Commonly Confused Concepts
+
+| Confusion | Clear Answer |
+|---|---|
+| Difference Engine vs Analytical Engine | Difference = polynomial tables only; Analytical = general-purpose, programmable concept |
+| ENIAC vs UNIVAC I | ENIAC = first general-purpose electronic; UNIVAC I = first commercial |
+| Transistor vs IC | Transistor = single switch; IC = many transistors on one chip |
+| VLSI vs ULSI | VLSI = 10,000+ gates; ULSI = millions of transistors |
+| ULSI vs SoC | ULSI = more transistors; SoC = full system on one chip |
+| Moore's Law "law" | It is an observation/prediction, not a physical law |
+
+[⬆ Back to Table of Contents](#toc)
+
+---
