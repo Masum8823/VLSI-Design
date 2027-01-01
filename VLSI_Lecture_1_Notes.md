@@ -390,3 +390,27 @@ Humans always wanted to do complex calculations easily. Early machines were buil
 [⬆ Back to Table of Contents](#toc)
 
 ---
+
+<a id="sec-5"></a>
+## 5. Moore's Law and Its Impact
+
+<a id="sec-5-1"></a>
+### 5.1 What is Moore's Law?
+
+**Easy Definition:** Moore's Law says the number of transistors on an IC **doubles approximately every two years**.
+
+**Explanation:** It is a **predictive observation** made by **Gordon Moore** (co-founder of Intel) in **1965**. It became a guiding goal for the semiconductor industry for decades, bringing better processing power and lower cost.
+
+**Key Points:**
+- Made by: **Gordon Moore**, Intel co-founder
+- Year: **1965**
+- Statement: transistors per IC **double about every 2 years**
+- Result: more processing power, lower cost
+
+**Example:** If a chip has 100 transistors today, then after 2 years it can have about 200, after 4 years about 400, after 6 years about 800.
+
+**Exam Tip:** Moore's Law is an **observation / prediction**, **not a law of physics**.
+
+[⬆ Back to Table of Contents](#toc)
+
+---
