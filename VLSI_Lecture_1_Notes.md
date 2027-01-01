@@ -568,3 +568,18 @@ Humans always wanted to do complex calculations easily. Early machines were buil
 5. Explain **why VLSI knowledge is important** for efficient chipset design.
 6. Discuss **Moore's Law** and its effects on IC design (performance, cost, miniaturization, power).
 7. Is **Moore's Law still valid today**? Explain challenges and new technologies.
+
+### Short Comparison Practice
+
+| Topic | Compare |
+|---|---|
+| Vacuum Tube vs Transistor | Size, power use, heat, reliability |
+| SSI vs VLSI | Number of gates, applications, era |
+| VLSI vs SoC | Chip complexity vs full system integration |
+| 1st vs 3rd generation | Technology, size, speed, cost |
+
+[⬆ Back to Table of Contents](#toc)
+
+---
+
+<p align="center"><b>End of VLSI Lecture 1 Notes</b></p>
