@@ -310,3 +310,20 @@ Humans always wanted to do complex calculations easily. Early machines were buil
 [⬆ Back to Table of Contents](#toc)
 
 ---
+
+
+<a id="sec-3-5"></a>
+### 3.5 Ultra Large Scale Integration (ULSI)
+
+**Easy Definition:** ULSI extends VLSI by putting **millions of transistors** on a single chip.
+
+**Key Points:**
+- Emerged in the **late 1980s and 1990s**
+- Used for **highly complex processors, memory devices, ASICs** (application-specific integrated circuits)
+- Important for **high-performance computing, telecommunications, consumer electronics**
+
+**Example:** Powerful processors in servers and advanced communication equipment.
+
+[⬆ Back to Table of Contents](#toc)
+
+---
