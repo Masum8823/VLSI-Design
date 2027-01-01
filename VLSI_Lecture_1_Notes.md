@@ -275,3 +275,19 @@ Humans always wanted to do complex calculations easily. Early machines were buil
 [⬆ Back to Table of Contents](#toc)
 
 ---
+<a id="sec-3-3"></a>
+### 3.3 Large Scale Integration (LSI)
+
+**Easy Definition:** ICs with **1000 to 10,000 gates** per chip.
+
+**Key Points:**
+- Popular in the **1970s and 1980s**
+- Used for **microprocessors, memory chips, digital signal processors**
+- **Intel 4004** is an example of LSI
+- Marks the shift toward **fully integrated computing systems**
+
+**Example:** Early calculator chips and the first microprocessors.
+
+[⬆ Back to Table of Contents](#toc)
+
+---
