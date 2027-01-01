@@ -441,3 +441,23 @@ Humans always wanted to do complex calculations easily. Early machines were buil
 [⬆ Back to Table of Contents](#toc)
 
 ---
+
+<a id="sec-5-3"></a>
+### 5.3 Effect of Moore's Law on IC Design
+
+| Effect | What happened |
+|---|---|
+| **Performance Improvement** | Higher transistor density → faster processors, better computing power |
+| **Cost Reduction** | Mass production of smaller transistors → lower cost per component |
+| **Miniaturization** | Compact devices → laptops, smartphones, wearables |
+| **Power Efficiency** | Smaller transistors use less power → better battery life |
+
+**Key Points (keywords to remember):** **Performance, Cost, Miniaturization, Power Efficiency**
+
+**Example:** Today's phone is far more powerful than a room-sized old computer, and it fits in your pocket.
+
+**Exam Tip:** A 4-point answer is perfect: **P-C-M-P** (Performance, Cost, Miniaturization, Power).
+
+[⬆ Back to Table of Contents](#toc)
+
+---
