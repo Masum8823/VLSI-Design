@@ -150,3 +150,30 @@
 [⬆ Back to Table of Contents](#toc)
 
 ---
+
+<a id="sec-5-2"></a>
+### 5.2 Comparison Table: P-Type vs N-Type
+
+| Parameter | P-Type | N-Type |
+|---|---|---|
+| **Impurity doped** | Trivalent impurity | Pentavalent impurity |
+| **Also known as** | **Acceptor** atom (because of an additional hole) | **Donor** atom (because of an additional electron) |
+| **Doped group** | **Group III** elements: boron, gallium, indium, aluminium | **Group V** elements: arsenic, antimony, bismuth, phosphorus |
+| **Majority carriers** | **Holes** | **Electrons** |
+| **Minority carriers** | Electrons | Holes |
+| **Conductivity due to** | Presence of holes | Presence of electrons |
+| **Electron concentration** | Low | Very high compared to P-type |
+| **Hole concentration** | High | Comparatively less than P-type |
+
+**Key Points:**
+- **P = Positive carriers (holes)**, **N = Negative carriers (electrons)**
+- P-type atom = **Acceptor**, N-type atom = **Donor**
+- Trivalent = **3** valence electrons (Group III), Pentavalent = **5** valence electrons (Group V)
+
+**Exam Tip:**
+- **Acceptor → P-type**, **Donor → N-type**. This is the most common mix-up.
+- Memory trick: **"3 → P, 5 → N"** (Trivalent → P-type, Pentavalent → N-type).
+
+[⬆ Back to Table of Contents](#toc)
+
+---
