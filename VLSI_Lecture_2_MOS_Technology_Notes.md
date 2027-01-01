@@ -261,3 +261,26 @@
 [⬆ Back to Table of Contents](#toc)
 
 ---
+
+<a id="sec-8"></a>
+## 8. Basic MOS Electrical Properties
+
+<a id="sec-8-1"></a>
+### 8.1 Terminal Voltages and Current
+
+| Symbol | Meaning |
+|---|---|
+| **V<sub>GS</sub>** | Gate-Source Voltage |
+| **V<sub>DS</sub>** | Drain-Source Voltage |
+| **I<sub>D</sub>** | Drain Current |
+| **V<sub>T</sub>** | Threshold Voltage (minimum V<sub>GS</sub> needed to turn the transistor ON) |
+
+**Key Points:**
+- **V<sub>GS</sub>** (gate voltage) controls the transistor
+- **I<sub>D</sub>** depends on **V<sub>GS</sub>** and **V<sub>DS</sub>**
+- On the output characteristic graph, **I<sub>D</sub> is plotted against V<sub>DS</sub>** for different V<sub>GS</sub> values
+- As **V<sub>GS</sub> increases**, **I<sub>D</sub> increases**
+
+[⬆ Back to Table of Contents](#toc)
+
+---
