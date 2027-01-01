@@ -327,3 +327,19 @@ Humans always wanted to do complex calculations easily. Early machines were buil
 [⬆ Back to Table of Contents](#toc)
 
 ---
+
+<a id="sec-3-6"></a>
+### 3.6 System on Chip (SoC)
+
+**Easy Definition:** SoC puts an **entire system** (CPU, GPU, memory, I/O interfaces, peripherals) onto **one chip**.
+
+**Key Points:**
+- **Most advanced form** of integration
+- Widely used in **smartphones, tablets, embedded systems**
+- Gives **high performance + energy efficiency** in compact devices
+
+**Example:** The main chip of a smartphone. CPU, GPU, memory controller and connectivity all sit inside one package.
+
+[⬆ Back to Table of Contents](#toc)
+
+---
