@@ -183,3 +183,29 @@ Humans always wanted to do complex calculations easily. Early machines were buil
 [⬆ Back to Table of Contents](#toc)
 
 ---
+
+<a id="sec-2"></a>
+## 2. Evolution of CPUs and Transistors
+
+<a id="sec-2-1"></a>
+### 2.1 How ICs Changed CPU Design
+
+**Easy Definition:** ICs turned CPUs from big separate components into a **single compact microprocessor chip**.
+
+**Explanation:** ICs (by Kilby and Noyce, late 1950s) cut size, cost and power, so smaller and more powerful CPUs became possible. CPUs evolved from large isolated parts into **microprocessors**.
+
+**Key Points:**
+- **Intel 4004 (1971):** first commercially available microprocessor
+  - **4-bit** processor
+  - Basic arithmetic and logic operations
+  - Around **2,300 transistors**
+- **Intel 8085 (1976):** **8-bit** architecture, better performance
+- **Intel Pentium (1993):** **superscalar architecture**, multiple pipelines, higher clock speeds
+
+**Example:** Intel 4004 is like the "first smartphone ancestor": tiny compared to old room-sized computers, but weak compared to today's chips.
+
+**Exam Tip:** **Intel 4004 = first commercial microprocessor, 4-bit, 1971.** Pentium is known for **superscalar + multiple pipelines**.
+
+[⬆ Back to Table of Contents](#toc)
+
+---
