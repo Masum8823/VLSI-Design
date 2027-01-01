@@ -542,3 +542,29 @@ Humans always wanted to do complex calculations easily. Early machines were buil
 [⬆ Back to Table of Contents](#toc)
 
 ---
+
+<a id="questions"></a>
+## 7. Important Questions
+
+### Short Questions
+
+1. What is an **Integrated Circuit (IC)**?
+2. Who invented the **transistor**, and when and where?
+3. Name the technology used in 1st, 2nd and 3rd generation computers.
+4. What is **ENIAC**? Why is it important?
+5. What was the **Intel 4004**? Mention its bit size and year.
+6. Define **VLSI**. How many gates does it contain?
+7. What is **SoC**?
+8. State **Moore's Law**. Who proposed it and when?
+9. What is **ULSI**?
+10. Why is Moore's Law slowing down?
+
+### Broad / Long Questions
+
+1. Describe the **evolution of computers** from mechanical calculators to third generation computers.
+2. Compare **vacuum tubes and transistors** (size, power, heat, reliability).
+3. Explain **how ICs revolutionized CPU design**. Mention Intel 4004, 8085 and Pentium.
+4. Classify ICs by **integration scale** with ranges and applications (SSI, MSI, LSI, VLSI, ULSI, SoC).
+5. Explain **why VLSI knowledge is important** for efficient chipset design.
+6. Discuss **Moore's Law** and its effects on IC design (performance, cost, miniaturization, power).
+7. Is **Moore's Law still valid today**? Explain challenges and new technologies.
