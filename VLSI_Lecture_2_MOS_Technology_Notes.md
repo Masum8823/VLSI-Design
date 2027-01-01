@@ -241,3 +241,23 @@
 [⬆ Back to Table of Contents](#toc)
 
 ---
+
+<a id="sec-7-2"></a>
+### 7.2 Types of Sealing / Packaging
+
+| Type | Features | Used In |
+|---|---|---|
+| **Plastic Packaging** | **Most common, cheap** | General electronics |
+| **Ceramic Packaging** | **High-end**, **better heat resistance** | High-performance applications |
+| **Hermetic Sealing** | **Completely airtight** | **Military or space** applications |
+
+**Key Points:**
+- Plastic = **cheapest + most common**
+- Ceramic = **better heat resistance**
+- Hermetic = **fully airtight**, for the toughest environments
+
+**Exam Tip:** Match properly: **Plastic → cheap**, **Ceramic → heat resistant**, **Hermetic → airtight (military/space).**
+
+[⬆ Back to Table of Contents](#toc)
+
+---
