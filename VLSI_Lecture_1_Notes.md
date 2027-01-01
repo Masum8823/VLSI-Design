@@ -36,3 +36,22 @@
 7. [Important Questions](#questions)
 
 ---
+
+<a id="sec-1"></a>
+## 1. Introduction to Computers and Early Electronics
+
+**Easy Definition:** Computers started as simple tools to do calculations faster and with fewer mistakes. Over time, the technology changed from mechanical parts → vacuum tubes → transistors → ICs.
+
+**Explanation:**
+Humans always wanted to do complex calculations easily. Early machines were built to **automate arithmetic**, so human effort and errors reduced.
+
+**Key Points:**
+- Need: faster and error-free calculation
+- Technology path: **Mechanical → Vacuum Tube → Transistor → IC → VLSI**
+- Each generation = smaller, faster, cheaper, more reliable
+
+**Exam Tip:** Understanding this evolution is the base for explaining *why VLSI is important*. Written questions often start with "Evolution of computer technology".
+
+[⬆ Back to Table of Contents](#toc)
+
+---
