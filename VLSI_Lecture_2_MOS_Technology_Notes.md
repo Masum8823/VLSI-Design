@@ -125,3 +125,28 @@
 [⬆ Back to Table of Contents](#toc)
 
 ---
+
+<a id="sec-5"></a>
+## 5. Semiconductor Basics: P-Type vs N-Type
+
+<a id="sec-5-1"></a>
+### 5.1 Formation of P-Type and N-Type
+
+**Easy Definition:**
+- **Intrinsic semiconductor:** pure semiconductor (example: **Silicon, Si**)
+- **Extrinsic semiconductor:** semiconductor made by adding impurity (doping)
+
+**Explanation:**
+- **P-type formation:** Silicon is doped with a **trivalent** atom (example: **Aluminium, Al**). One covalent bond stays **incomplete**, creating a **hole**.
+- **N-type formation:** Silicon is doped with a **pentavalent** atom (example: **Phosphorus, P**). Four bonds are complete, and one extra **free electron** is left.
+
+**Key Points:**
+- **Doping** = adding impurity to pure semiconductor
+- P-type → **hole** created (incomplete covalent bond)
+- N-type → **free electron** created
+
+**Example:** Think of a seat arrangement. In P-type, there is an **empty seat** (hole). In N-type, there is **one extra person** (free electron) without a seat.
+
+[⬆ Back to Table of Contents](#toc)
+
+---
