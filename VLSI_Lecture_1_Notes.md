@@ -209,3 +209,25 @@ Humans always wanted to do complex calculations easily. Early machines were buil
 [⬆ Back to Table of Contents](#toc)
 
 ---
+
+<a id="sec-2-2"></a>
+### 2.2 CPU Generations Timeline
+
+| Generation | Years | Technology | Word Size | Example Chips |
+|---|---|---|---|---|
+| **1st** | 1971 – 1973 | **PMOS** | 4 → 8 bit | 4004 (4-bit), 8008 (8-bit), M6800 |
+| **2nd** | 1974 – 1977 | **NMOS** | 8 → 12 bit | 8080, 8085, IM6100 (12-bit) |
+| **3rd** | 1978 – 1980 | **HMOS** | 16 bit | 8086, 80186, 80286, 68000 |
+| **4th** | 1981 – 1987 | **HCMOS** | 32 bit | 80386, 68020, 68030, HP32 |
+| **5th** | 1995 – now | (modern) | **64 bit** | Pentium and later |
+
+**Key Points:**
+- Trend: **4 → 8 → 16 → 32 → 64 bit**
+- Technology trend: **PMOS → NMOS → HMOS → HCMOS**
+- Every generation = more transistors, more power, better speed
+
+**Exam Tip:** Learn the **bit-size progression** with technology names. Examiners like "Which technology was used in the 4th generation CPUs?" (**HCMOS**).
+
+[⬆ Back to Table of Contents](#toc)
+
+---
