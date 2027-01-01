@@ -85,3 +85,33 @@ Humans always wanted to do complex calculations easily. Early machines were buil
 [⬆ Back to Table of Contents](#toc)
 
 ---
+
+<a id="sec-1-2"></a>
+### 1.2 First Generation Computers (1940s – 1950s)
+
+**Technology Used:** **Vacuum Tubes**
+
+**Easy Definition:** First generation computers were the first *electronic* computers, built using vacuum tubes as switches.
+
+**Explanation:** Vacuum tubes work as electronic switches that **amplify and control electrical signals**. They were faster than mechanical devices, but had many problems.
+
+**Key Points:**
+- Marked the shift from **mechanical → electronic** computing
+- Faster than mechanical machines
+- **Problems:**
+  - Very bulky (a whole room!)
+  - High power consumption
+  - Overheating
+  - Frequent failures, constant maintenance
+- **Examples:**
+  - **ENIAC (1946):** first general-purpose programmable electronic computer
+  - **UNIVAC I (1951):** first commercially available computer
+- **Uses:** scientific research, military (code-breaking, ballistic calculations in World War II)
+
+**Example:** Think of old bulb-based machines. Thousands of glowing bulbs, lots of heat, and one burnt bulb can stop the whole system.
+
+**Exam Tip:** **ENIAC = first general-purpose programmable electronic computer**, **UNIVAC I = first commercial computer**. Do not swap them.
+
+[⬆ Back to Table of Contents](#toc)
+
+---
