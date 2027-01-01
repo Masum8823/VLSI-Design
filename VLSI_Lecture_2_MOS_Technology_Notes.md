@@ -106,3 +106,22 @@
 [⬆ Back to Table of Contents](#toc)
 
 ---
+
+<a id="sec-4"></a>
+## 4. Why MOS is Popular
+
+**Easy Definition:** MOS technology is popular because it is **simple to make, uses less power, and packs many transistors in a small area.**
+
+**Key Points:**
+- **Simple fabrication** (easy to manufacture)
+- **Low power consumption**
+- **High density and integration** (many transistors in small space)
+- **Widely used** in **CPUs and memory chips**
+
+**Example:** A phone battery lasts longer when its chip is made with low-power MOS technology.
+
+**Exam Tip:** For "Why MOS is popular", write **3 reasons: simple fabrication, low power, high density.** Add "used in CPUs and memory" as an application.
+
+[⬆ Back to Table of Contents](#toc)
+
+---
