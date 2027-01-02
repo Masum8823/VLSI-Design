@@ -425,3 +425,47 @@
 [⬆ Back to Table of Contents](#toc)
 
 ---
+
+
+<a id="questions"></a>
+## 11. Important Questions
+
+### Short Questions
+
+1. What is **microelectronics**? Name its main components.
+2. What does **MOS** stand for?
+3. Name the **3 terminals** of a MOSFET.
+4. What is the role of the **Gate** in a MOSFET?
+5. Write the difference between **NMOS and PMOS** in one line each.
+6. What is **CMOS**?
+7. What is **doping**? What are **acceptor and donor** atoms?
+8. Name **3 reasons** why MOS technology is popular.
+9. What is **sealing**? Why is it needed?
+10. What are the **3 modes** of MOSFET operation?
+11. Write the formula for **V<sub>DSsat</sub>**.
+
+### Broad / Long Questions
+
+1. Explain **MOS technology and the MOSFET**, including its terminals and working principle.
+2. Compare **P-type and N-type semiconductors** in a table (at least 6 points).
+3. Draw and explain the **construction of NMOS and PMOS**.
+4. Explain the **types of sealing / packaging** with applications.
+5. Explain the **I<sub>D</sub>–V<sub>DS</sub> characteristics** with Cutoff, Linear and Saturation regions.
+6. Explain how NMOS and PMOS work as **switches** (G = 0 and G = 1).
+7. Draw a **CMOS inverter** and explain its working with a truth table.
+8. Why is **CMOS** considered **power efficient**?
+
+### Short Comparison Practice
+
+| Topic | Compare |
+|---|---|
+| NMOS vs PMOS | Carriers, speed, bulk type, ON condition |
+| P-type vs N-type | Impurity, carriers, conductivity |
+| Plastic vs Ceramic vs Hermetic | Cost, heat resistance, airtightness |
+| Linear vs Saturation | Current behaviour, V<sub>DS</sub> condition |
+
+[⬆ Back to Table of Contents](#toc)
+
+---
+
+<p align="center"><b>End of VLSI Lecture 2 (MOS Technology) Notes</b></p>
