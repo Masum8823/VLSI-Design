@@ -315,3 +315,26 @@
 [⬆ Back to Table of Contents](#toc)
 
 ---
+
+<a id="sec-8-3"></a>
+### 8.3 MOS as a Switch
+
+**Easy Definition:** In digital circuits, a MOS transistor works like an **ON/OFF switch** controlled by the **Gate** (G = 0 or G = 1).
+
+| Transistor | G = 0 | G = 1 |
+|---|---|---|
+| **NMOS** | **OFF** | **ON** |
+| **PMOS** | **ON** | **OFF** |
+
+**Key Points:**
+- **NMOS** turns ON with **logic 1** (high) at the gate
+- **PMOS** turns ON with **logic 0** (low) at the gate
+- They work **opposite** to each other, and this is the secret of CMOS
+
+**Example:** NMOS is like a switch that turns on when you **press** it (1). PMOS is like a switch that turns on when you **release** it (0).
+
+**Exam Tip:** **NMOS: 1 → ON. PMOS: 0 → ON.** Learn this table by heart. It is the base of CMOS logic.
+
+[⬆ Back to Table of Contents](#toc)
+
+---
