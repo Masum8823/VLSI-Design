@@ -373,3 +373,29 @@
 [⬆ Back to Table of Contents](#toc)
 
 ---
+
+<a id="revision"></a>
+## 10. Revision Sheet
+
+### Quick Summary
+
+| Topic | Remember This |
+|---|---|
+| **MOS** | Metal-Oxide-Semiconductor |
+| **MOSFET terminals** | Gate (G), Source (S), Drain (D) |
+| **Gate role** | Controls S-D current by electric field |
+| **NMOS** | Electrons, faster |
+| **PMOS** | Holes, slower |
+| **CMOS** | NMOS + PMOS together, efficient |
+| **Why MOS popular** | Simple fabrication, low power, high density |
+| **P-type** | Trivalent (Group III), acceptor, holes are majority |
+| **N-type** | Pentavalent (Group V), donor, electrons are majority |
+| **NMOS construction** | p-type bulk, n-type S/D |
+| **PMOS construction** | n-type bulk, p-type S/D |
+| **Sealing protects from** | Moisture, dust, damage, contamination |
+| **Packaging types** | Plastic (cheap), Ceramic (heat resistant), Hermetic (airtight) |
+| **Modes** | Cutoff, Linear, Saturation |
+| **Saturation boundary** | V<sub>DSsat</sub> = V<sub>GS</sub> − V<sub>T</sub> |
+| **NMOS switch** | G=1 ON, G=0 OFF |
+| **PMOS switch** | G=0 ON, G=1 OFF |
+| **CMOS inverter** | V<sub>IN</sub>=0 → V<sub>OUT</sub>=1; V<sub>IN</sub>=1 → V<sub>OUT</sub>=0 |
