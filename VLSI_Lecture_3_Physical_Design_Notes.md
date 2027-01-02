@@ -41,3 +41,27 @@
 8. [Important Questions](#questions)
 
 ---
+
+<a id="sec-1"></a>
+## 1. Physical Design
+
+<a id="sec-1-1"></a>
+### 1.1 What is Physical Design?
+
+**Easy Definition:** Physical design **converts a circuit description into a geometric description** (a layout) that can be used to **manufacture a chip**.
+
+**Explanation:** After circuit design is finished, we only have gates and connections on paper. Physical design decides **where each part sits on the chip and how wires connect them**. The final geometric layout goes to **fabrication**. It also helps in **cost effectiveness**.
+
+**Key Points:**
+- Input: **Circuit design**
+- Output: **Geometric layout** → goes to **Fabrication**
+- The geometric description is used to **manufacture the chip**
+- Good physical design = **lower cost**
+
+**Example:** Think of building a house. The circuit design is the *list of rooms and how they connect*. Physical design is the **actual blueprint**: exact room positions, sizes, and where the wires and pipes go.
+
+**Exam Tip:** Write the one-line answer: **"Physical design converts a circuit description into a geometric description for chip manufacturing."**
+
+[⬆ Back to Table of Contents](#toc)
+
+---
