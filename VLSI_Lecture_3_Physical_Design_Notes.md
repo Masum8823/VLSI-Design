@@ -65,3 +65,46 @@
 [⬆ Back to Table of Contents](#toc)
 
 ---
+
+
+<a id="sec-1-2"></a>
+### 1.2 Physical Design Cycle (Flow)
+
+**Easy Definition:** The physical design cycle is the **step-by-step process** from circuit design to a manufacturable layout.
+
+**Flow:**
+
+```
+Circuit Design
+      ↓
+1. Logic Partitioning
+      ↓
+2. Floorplanning, Placement & Pin Assignment
+      ↓
+3. Routing (Global + Detailed)
+      ↓
+4. Compaction
+      ↓
+5. Extraction & Verification
+      ↓
+Fabrication
+```
+
+| Step | What it does |
+|---|---|
+| **1. Partitioning** | Breaks a big circuit into smaller parts (cuts the circuit) |
+| **2. Floorplanning & Placement** | Decides where blocks/cells are placed on the chip |
+| **3. Routing** | Draws the metal wires to connect the pins |
+| **4. Compaction** | Squeezes the layout to reduce area |
+| **5. Extraction & Verification** | Extracts circuit details from the layout and checks it is correct |
+
+**Key Points:**
+- **5 steps** in total
+- Order is fixed: **Partition → Floorplan/Placement → Route → Compact → Verify**
+- Pin assignment is done together with floorplanning and placement
+
+**Exam Tip:** Memorize the 5 steps in order. Short form: **P-F-R-C-E** (Partitioning, Floorplanning, Routing, Compaction, Extraction). This is the **most important question** from this chapter.
+
+[⬆ Back to Table of Contents](#toc)
+
+---
