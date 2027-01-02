@@ -108,3 +108,29 @@ Fabrication
 [⬆ Back to Table of Contents](#toc)
 
 ---
+
+
+<a id="sec-2"></a>
+## 2. Circuit Partitioning
+
+<a id="sec-2-1"></a>
+### 2.1 What is Partitioning?
+
+**Easy Definition:** Partitioning means **breaking a complex system into smaller subsystems (modules)**.
+
+**Explanation:** A full chip is too big to design in one go. So we split it into smaller modules. Each module can be designed **independently**. The splitting is repeated **hierarchically** until each part has a **manageable size**.
+
+**Key Points:**
+- Decomposition of a complex system into **smaller subsystems**
+- Each subsystem is designed **independently**
+- The scheme must **minimize interconnections** between subsystems
+- Done **hierarchically** until each part is of manageable size
+- Output: **Module 1, Module 2, ... Module n + Interface information**
+
+**Example:** Like dividing a big group assignment among team members. Each person works on their own part, but the **number of times they must talk to each other** should be small.
+
+**Exam Tip:** The three main keywords: **independent design, minimum interconnection, hierarchical.**
+
+[⬆ Back to Table of Contents](#toc)
+
+---
