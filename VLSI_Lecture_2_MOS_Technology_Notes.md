@@ -338,3 +338,38 @@
 [⬆ Back to Table of Contents](#toc)
 
 ---
+
+<a id="sec-9"></a>
+## 9. CMOS Inverter Circuit
+
+**Easy Definition:** A **CMOS inverter** is a NOT gate made with **one PMOS and one NMOS** connected together. It gives the **opposite** of the input.
+
+**Circuit Connections:**
+- **PMOS** is connected to **V<sub>DD</sub>** (top, power supply)
+- **NMOS** is connected to **GND / V<sub>SS</sub>** (bottom, ground)
+- **Both gates** are connected together = **V<sub>IN</sub>** (input)
+- **Drains** are connected together = **V<sub>OUT</sub>** (output)
+
+**Working (Truth Table):**
+
+| V<sub>IN</sub> | PMOS | NMOS | V<sub>OUT</sub> | Why |
+|---|---|---|---|---|
+| **0** (Low) | **ON** | OFF | **1** (High, V<sub>DD</sub>) | PMOS connects output to V<sub>DD</sub> |
+| **1** (High) | OFF | **ON** | **0** (Low, GND) | NMOS connects output to GND |
+
+**Key Points:**
+- Output is **always the opposite** of the input (**NOT gate**)
+- **Only one transistor is ON at a time**, so there is almost **no direct current from V<sub>DD</sub> to GND** in steady state
+- This gives **low power consumption**
+- This is why **CMOS = efficient** (combines the speed of NMOS with the low-power nature of the pair)
+
+**Example:** Like a **see-saw**. When one side goes up (ON), the other goes down (OFF).
+
+**Exam Tip:**
+- Always draw the circuit with **PMOS at top (to V<sub>DD</sub>)** and **NMOS at bottom (to GND)**.
+- Write the **truth table** with both input cases. It gives easy full marks.
+- Key answer for "Why CMOS is low power": **one transistor is always OFF, so no direct path from V<sub>DD</sub> to GND (in steady state).**
+
+[⬆ Back to Table of Contents](#toc)
+
+---
