@@ -1,0 +1,43 @@
+# VLSI Lecture 3: Physical Design Flow
+
+> **Course:** VLSI Design (CSE 4241)
+> **Chapter:** Lecture 3 (Physical Design Flow)
+> **Covers:** Physical Design Cycle → Circuit Partitioning → Floorplanning → Slicing Trees & Polish Expression → Floorplan vs Placement → Routing (Global & Detailed) → Routing Models
+
+---
+
+<a id="toc"></a>
+## Table of Contents
+
+1. [Physical Design](#sec-1)
+   - [1.1 What is Physical Design?](#sec-1-1)
+   - [1.2 Physical Design Cycle (Flow)](#sec-1-2)
+2. [Circuit Partitioning](#sec-2)
+   - [2.1 What is Partitioning?](#sec-2-1)
+   - [2.2 Objective and Cut Size](#sec-2-2)
+   - [2.3 Output of Partitioning: Hard and Soft Blocks](#sec-2-3)
+   - [2.4 Problem Formulation](#sec-2-4)
+   - [2.5 Partitioning Algorithms](#sec-2-5)
+3. [Floorplanning](#sec-3)
+   - [3.1 What is Floorplanning?](#sec-3-1)
+   - [3.2 Objectives and Inputs](#sec-3-2)
+   - [3.3 Floorplan Specification](#sec-3-3)
+   - [3.4 Slicing Structure and Slicing Tree](#sec-3-4)
+   - [3.5 Skewed Slicing Tree](#sec-3-5)
+   - [3.6 Polish Expression](#sec-3-6)
+   - [3.7 Non-Slicing Floorplan (Wheel)](#sec-3-7)
+   - [3.8 Hierarchical Floorplan](#sec-3-8)
+   - [3.9 Slicing vs Non-Slicing (Table)](#sec-3-9)
+4. [Floorplanning vs Placement](#sec-4)
+5. [Routing](#sec-5)
+   - [5.1 What is Routing?](#sec-5-1)
+   - [5.2 Types of Routing](#sec-5-2)
+   - [5.3 Global vs Detailed Routing (Table)](#sec-5-3)
+6. [Routing Models](#sec-6)
+   - [6.1 Grid-Based vs Gridless Model](#sec-6-1)
+   - [6.2 Multi-Layer Routing Models](#sec-6-2)
+   - [6.3 Routing Layer Models Summary](#sec-6-3)
+7. [Revision Sheet](#revision)
+8. [Important Questions](#questions)
+
+---
