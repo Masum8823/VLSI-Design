@@ -399,3 +399,29 @@
 | **NMOS switch** | G=1 ON, G=0 OFF |
 | **PMOS switch** | G=0 ON, G=1 OFF |
 | **CMOS inverter** | V<sub>IN</sub>=0 → V<sub>OUT</sub>=1; V<sub>IN</sub>=1 → V<sub>OUT</sub>=0 |
+
+### Must-Remember Keywords
+
+- **Microelectronics:** transistors, capacitors, resistors, diodes
+- **MOSFET:** Gate, Source, Drain, electric field
+- **Doping:** trivalent → P-type, pentavalent → N-type
+- **Acceptor** (P-type) vs **Donor** (N-type)
+- **Gate oxide**, **bulk**, **metal contact**
+- **Leakage current, corrosion, reliability**
+- **Threshold voltage (V<sub>T</sub>)**
+- **V<sub>DD</sub>, GND/V<sub>SS</sub>, V<sub>IN</sub>, V<sub>OUT</sub>**
+
+### Commonly Confused Concepts
+
+| Confusion | Clear Answer |
+|---|---|
+| NMOS vs N-type | NMOS = transistor type; N-type = semiconductor doping type |
+| Acceptor vs Donor | Acceptor → P-type; Donor → N-type |
+| NMOS vs PMOS bulk | NMOS bulk = p-type; PMOS bulk = n-type |
+| NMOS vs PMOS ON condition | NMOS ON at 1; PMOS ON at 0 |
+| Plastic vs Ceramic vs Hermetic | Cheap / heat resistant / airtight |
+| Linear vs Saturation | Linear: I<sub>D</sub> rises with V<sub>DS</sub>; Saturation: I<sub>D</sub> flat |
+
+[⬆ Back to Table of Contents](#toc)
+
+---
