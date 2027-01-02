@@ -284,3 +284,34 @@
 [⬆ Back to Table of Contents](#toc)
 
 ---
+
+<a id="sec-8-2"></a>
+### 8.2 Modes of Operation
+
+**Easy Definition:** A MOSFET works in 3 modes: **Cutoff, Linear, Saturation.**
+
+| Mode | Condition | What happens |
+|---|---|---|
+| **Cutoff** | V<sub>GS</sub> < V<sub>T</sub> | Transistor is **OFF**, no (almost zero) drain current |
+| **Linear** | V<sub>GS</sub> > V<sub>T</sub> and V<sub>DS</sub> < V<sub>GS</sub> − V<sub>T</sub> | I<sub>D</sub> **increases** with V<sub>DS</sub> (acts like a resistor) |
+| **Saturation** | V<sub>GS</sub> > V<sub>T</sub> and V<sub>DS</sub> ≥ V<sub>GS</sub> − V<sub>T</sub> | I<sub>D</sub> becomes **almost constant** (flat curve) |
+
+**Key Points:**
+- **Boundary line** between Linear and Saturation: **V<sub>DSsat</sub> = V<sub>GS</sub> − V<sub>T</sub>** (the dotted curve in the graph)
+- **Linear region** = curve part (rising)
+- **Saturation region** = flat part
+- **Cutoff** = the bottom line (I<sub>D</sub> = 0)
+
+**Example:** Think of a **water tap**:
+- Cutoff = tap closed
+- Linear = tap opened slightly, flow increases as pressure increases
+- Saturation = pipe is full, more pressure does not increase flow
+
+**Exam Tip:**
+- Remember the key formula: **V<sub>DSsat</sub> = V<sub>GS</sub> − V<sub>T</sub>**
+- Graph question: label **axes (I<sub>D</sub> vs V<sub>DS</sub>), the 3 regions, the dotted boundary and increasing V<sub>GS</sub> curves.**
+- Condition ranges (V<sub>GS</sub> vs V<sub>T</sub>) are standard textbook rules. Match them with your teacher's notation.
+
+[⬆ Back to Table of Contents](#toc)
+
+---
